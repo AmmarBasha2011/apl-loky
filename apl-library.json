@@ -1,0 +1,20 @@
+{
+  "name": "loky",
+  "package": "loky",
+  "version": "1.0.0",
+  "title": "مكتبة loky — مكتبة loky للغة APL للغة APL",
+  "description": "مكتبة loky للغة APL. كلمات عربية للغة APL تلف حزمة loky.",
+  "entry": "loky_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "loky"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "loky"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-loky"
+}
